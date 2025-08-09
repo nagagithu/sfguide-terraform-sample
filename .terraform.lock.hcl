@@ -4,7 +4,7 @@
 provider "registry.terraform.io/snowflakedb/snowflake" {
   version = "2.5.0"
   hashes = [
-    "h1:9wmfaLczWb8YXPNYD9GMqUnlWjWl/bjiFUVFf3zvvjA=",
+    "h1:u2zVatwmQEJGgGBgrzjrMqPCHnopcCv4rKN70NXNbII=",
     "zh:094b7ea32b8b58ecb8550d9f51bcb241bcaf551cba1296e8449edb1f3f51d795",
     "zh:1b71e59ed060370a4f162ef1cd2c2b5d3f6748b0ace13d78a7cef8d150153b6c",
     "zh:3d4c85910b23dd5d354905edd1bdb5d348816087635497e14a1af13791e73163",
